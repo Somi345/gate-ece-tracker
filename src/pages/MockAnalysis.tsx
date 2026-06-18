@@ -139,7 +139,7 @@ export default function MockAnalysis() {
               <Trash2 size={20} />
             </button>
             <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
-              <div className="md:col-span-1 border-r border-slate-700/50 pr-6">
+              <div className="md:col-span-1 border-b md:border-b-0 md:border-r border-slate-700/50 pb-4 md:pb-0 md:pr-6 mb-4 md:mb-0">
                 <p className="text-sm text-slate-400 mb-1">{mock.date}</p>
                 <h3 className="font-bold text-white text-lg mb-4 leading-tight">{mock.name}</h3>
                 <div className="flex gap-4">

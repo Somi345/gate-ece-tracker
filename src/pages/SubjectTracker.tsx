@@ -53,17 +53,17 @@ export default function SubjectTracker() {
                 </div>
               </div>
               
-              <div className="flex items-center gap-3 md:ml-auto ml-12">
-                <a href={topic.lecture} target="_blank" rel="noreferrer" className="btn-secondary py-1.5 text-sm hover:bg-red-500/10 hover:text-red-400 hover:border-red-500/20 border border-transparent">
+              <div className="flex flex-wrap items-center gap-2 md:gap-3 md:ml-auto ml-12 mt-2 md:mt-0">
+                <a href={topic.lecture} target="_blank" rel="noreferrer" className="btn-secondary flex-1 justify-center py-1.5 text-sm hover:bg-red-500/10 hover:text-red-400 hover:border-red-500/20 border border-transparent">
                   <Video size={16} /> YT
                 </a>
-                <a href={topic.notes} target="_blank" rel="noreferrer" className="btn-secondary py-1.5 text-sm hover:bg-blue-500/10 hover:text-blue-400 hover:border-blue-500/20 border border-transparent">
+                <a href={topic.notes} target="_blank" rel="noreferrer" className="btn-secondary flex-1 justify-center py-1.5 text-sm hover:bg-blue-500/10 hover:text-blue-400 hover:border-blue-500/20 border border-transparent">
                   <FileText size={16} /> PDF
                 </a>
-                <a href={topic.formula} className="btn-secondary py-1.5 text-sm hover:bg-purple-500/10 hover:text-purple-400 hover:border-purple-500/20 border border-transparent">
-                  <Calculator size={16} /> Formula
+                <a href={topic.formula} className="btn-secondary flex-1 justify-center py-1.5 text-sm hover:bg-purple-500/10 hover:text-purple-400 hover:border-purple-500/20 border border-transparent">
+                  <Calculator size={16} /> Form
                 </a>
-                <a href={topic.pyq} className="btn-secondary py-1.5 text-sm hover:bg-orange-500/10 hover:text-orange-400 hover:border-orange-500/20 border border-transparent">
+                <a href={topic.pyq} className="btn-secondary flex-1 justify-center py-1.5 text-sm hover:bg-orange-500/10 hover:text-orange-400 hover:border-orange-500/20 border border-transparent">
                   <History size={16} /> PYQ
                 </a>
               </div>

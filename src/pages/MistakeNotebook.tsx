@@ -64,9 +64,9 @@ export default function MistakeNotebook() {
               value={formData.correctConcept} onChange={e => setFormData({...formData, correctConcept: e.target.value})} />
           </div>
           
-          <div className="col-span-full flex justify-end gap-3 mt-4">
-            <button type="button" onClick={() => setShowForm(false)} className="btn-secondary">Cancel</button>
-            <button type="submit" className="btn-primary">Save Mistake</button>
+          <div className="col-span-full flex flex-col sm:flex-row justify-end gap-3 mt-4">
+            <button type="button" onClick={() => setShowForm(false)} className="btn-secondary w-full sm:w-auto justify-center">Cancel</button>
+            <button type="submit" className="btn-primary w-full sm:w-auto justify-center">Save Mistake</button>
           </div>
         </form>
       )}

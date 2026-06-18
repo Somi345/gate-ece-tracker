@@ -57,11 +57,11 @@ export default function FormulaBook() {
                   
                   return (
                     <div key={topic.id} className={`p-5 rounded-xl border transition-all duration-300 ${isRevised ? 'border-primary-500/50 bg-primary-900/10' : 'border-slate-800 bg-dark-900'}`}>
-                      <div className="flex justify-between items-start mb-4">
+                      <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-4 gap-3">
                         <h3 className="text-lg font-bold text-slate-100">{topic.name}</h3>
                         <button 
                           onClick={() => toggleFormulaRevision(topic.id)}
-                          className={`flex items-center gap-2 px-3 py-1.5 rounded-lg border transition-colors ${isRevised ? 'border-primary-500 text-primary-400 bg-primary-500/10' : 'border-slate-700 text-slate-400 hover:border-slate-500'}`}
+                          className={`flex items-center justify-center w-full sm:w-auto gap-2 px-3 py-1.5 rounded-lg border transition-colors ${isRevised ? 'border-primary-500 text-primary-400 bg-primary-500/10' : 'border-slate-700 text-slate-400 hover:border-slate-500'}`}
                         >
                           {isRevised ? <CheckCircle2 size={16} /> : <Circle size={16} />}
                           <span className="text-sm font-medium">{isRevised ? 'Revised' : 'Mark Revised'}</span>
